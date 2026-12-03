@@ -1,0 +1,13 @@
+fastapi
+uvicorn[standard]
+langchain
+langchain-classic
+langchain-groq
+langchain-chroma
+langchain-google-genai
+langchain-tavily
+python-dotenv
+
+
+# pip install -r requirements.txt
+# python -m pip install -r requirements.txt
